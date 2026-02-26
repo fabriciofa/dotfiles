@@ -1,3 +1,7 @@
+-- colorscheme
+local shared = require("config.shared")
+vim.cmd("colorscheme " .. shared.colorscheme)
+
 -- options
 vim.opt.nu = true
 vim.opt.relativenumber = true
