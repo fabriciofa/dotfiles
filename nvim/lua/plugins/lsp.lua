@@ -12,6 +12,7 @@ return {
   {
     "neovim/nvim-lspconfig",
     config = function()
+      local capabilities = require("cmp_nvim_lsp").default_capabilities()
       vim.diagnostic.config({
         virtual_text = true,
         -- virtual_lines = true,
@@ -22,7 +23,7 @@ return {
 
       vim.lsp.inlay_hint.enable(true)
 
-      vim.lsp.config("lua_ls", {})
+      vim.lsp.config("lua_ls", { capabilities = capabilities })
       vim.lsp.enable({ "lua_ls" })
     end,
   },
