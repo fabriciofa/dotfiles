@@ -1,4 +1,5 @@
 map = vim.keymap.set
+buf = vim.lsp.buf
 
 -- nvim 
 map("n", "<leader>q", "<cmd> bdelete <CR>", { desc = "close selected buffer" })
@@ -14,6 +15,11 @@ map("n", "<leader>ff", telescope.find_files, { desc = "[telescope] find files" }
 map("n", "<leader>fg", telescope.live_grep, { desc = "[telescope] live grep" })
 map("n", "<leader>fb", telescope.buffers, { desc = "[telescope] buffers" })
 map("n", "<leader>fh", telescope.help_tags, { desc = "[telescope] help tags" })
+
+-- lsp
+map("n", "K", buf.hover, { desc = "[lsp] display information under cursor " })
+map("n", "gd", buf.definition, { desc = "[lsp] goto definition" })
+map("n", "<leader>ca", buf.code_action, { desc = "[lsp] show code actions" })
 
 -- bufferline
 map("n", ">", "<cmd> BufferLineCycleNext <CR>", { desc = "[bufferline] cycle next buffer" })
