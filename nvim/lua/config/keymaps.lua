@@ -21,6 +21,9 @@ map("n", "K", buf.hover, { desc = "[lsp] display information under cursor " })
 map("n", "gd", buf.definition, { desc = "[lsp] goto definition" })
 map("n", "<leader>ca", buf.code_action, { desc = "[lsp] show code actions" })
 
+-- none-ls
+map("n", "<leader>cf", buf.format, { desc = "[none-ls] format code" })
+
 -- bufferline
 map("n", ">", "<cmd> BufferLineCycleNext <CR>", { desc = "[bufferline] cycle next buffer" })
 map("n", "<", "<cmd> BufferLineCyclePrev <CR>", { desc = "[bufferline] cycle prev buffer" })
