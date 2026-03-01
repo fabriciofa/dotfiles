@@ -30,11 +30,6 @@ return {
   config = function(_, opts)
     require("nvim-treesitter").setup(opts)
     require("nvim-treesitter").install(opts.ensure_installed)
-    vim.filetype.add({
-      pattern = {
-        [".*%.nginx"] = "nginx",
-      }
-    })
     vim.api.nvim_create_autocmd("FileType", {
       pattern = opts.ensure_installed,
       callback = function()
