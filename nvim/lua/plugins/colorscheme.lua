@@ -1,14 +1,18 @@
 return {
   {
-    "folke/tokyonight.nvim",
+    "catppuccin/nvim",
+    name = "catppuccin",
     priority = 1000,
-  },
-  {
-    "olimorris/onedarkpro.nvim",
-    priority = 1000,
-  },
-  {
-    "ellisonleao/gruvbox.nvim", 
-    priority = 1000, 
-  },
+    opts = {
+      integrations = {
+        nvimtree = true,
+        noice = true,
+        cmp = true,
+        mason = true,
+        telescope = true,
+        treesitter_context = true,
+        which_key = true
+      },
+    }
+  }
 }
